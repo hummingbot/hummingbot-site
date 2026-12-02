@@ -80,17 +80,17 @@ In response, the Foundation has reduced headcount and made operations more effic
 | Year | Revenues (USD) | Expenses (USD) | Net Income (USD) | 
 |------|----------|----------|------------|
 | 2022 | 423,392  | 612,052  | -188,660   |
-| 2023 | 309,466  | 415.952  | -106,487   |
+| 2023 | 309,466  | 415,078  | -105,613   |
 
 Originally, the Foundation depends on its original parent company CoinAlpha for financial backing, but this arrangement was terminated in September 2023. To cover expenses, the Foundation entered into a loan agreement with Botcamp Inc, a separate for-profit company that operates the [Botcamp](https://www.botcamp.xyz/) educational platform. 
 
-While the Foundation still currently maintains outstanding loans to both CoinAlpha and Botcamp Inc along with other liabilities, we project Net Income to be positive in 2024, based on increased partnership and sponsorship revenue along with lowered expenses compared to 2022 and 2023, and we aim to reduce outstanding liabilities over the course of the year.
+While the Foundation still currently maintains outstanding loans to both CoinAlpha and Botcamp Inc, we project Net Income to be positive in 2024, based on increased partnership and sponsorship revenue along with lowered expenses compared to 2022 and 2023, and we aim to reduce outstanding liabilities over the course of the year.
 
 | Foundation Account | 2023 Ending Value (USD) |
 |--------------|-----------|
-| Total Assets | 2,235,600 |
-| Total Assets (ex-HBOT) | 82,061 |
-| Total Liabilities | 203,678 |
+| Total Assets | 2,235,611 |
+| Total Assets (ex-HBOT) | 82,072 |
+| Total Liabilities | 106,941 |
 
 For more information, see the **2023 Financials** and **2022 Financials** tabs, respectively, in [HBOT Tracker](https://docs.google.com/spreadsheets/d/1UNAumPMnXfsghAAXrfKkPGRH9QlC8k7Cu1FGQVL1t0M/edit?usp=sharing).
 
@@ -126,11 +126,11 @@ Largely, the HBOT system has succeeded in incentivizing community developers and
 | Epoch | Quarter(s)    | HBOT Distributed | # of Distributions | Avg HBOT Distribution Amount | Unique Wallets |
 |-------|---------------|------------------|--------------------|-------------------------|----------------|
 | 1     | Q1 + Q2 2022  | 21,684,357       | 36                 | 602,343                 | 30             |
-| 2     | Q3 + Q4 2022  | 9,933,664        | 74                 | 134,239                 | 30             |
+| 2     | Q3 + Q4 2022  | 21,736,884       | 75                 | 289,825                 | 30             |
 | 3     | Q1 2023       | 7,132,497        | 172                | 41,468                  | 43             |
 | 4     | Q2 2023       | 3,343,119        | 120                | 27,859                  | 27             |
-| 5     | Q3 2023       | 4,625,551        | 89                 | 51,972                  | 33             |
-| 6     | Q4 2023       | 2,158,366        | 59                 | 36,582                  | 30             |
+| 5     | Q3 2023       | 4,623,181        | 89                 | 51,946                  | 33             |
+| 6     | Q4 2023       | 4,474,307        | 80                 | 55,929                  | 29             |
 
 For more information on governace, see the  **HBOT Distributions** and other tabs in [HBOT Tracker](https://docs.google.com/spreadsheets/d/1UNAumPMnXfsghAAXrfKkPGRH9QlC8k7Cu1FGQVL1t0M/edit?usp=sharing).
 

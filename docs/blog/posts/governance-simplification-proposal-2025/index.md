@@ -12,7 +12,7 @@ categories:
 
 *By [Michael Feng](https://x.com/fengtality), co-founder of Hummingbot*
 
-The vesting period for all HBOT token holders has now ended, including all CoinAlpha investors, Foundation team members, and CoinAlpha team members. Fully vested, HBOT's circulating supply stands at 666,576,768 HBOT, with the Foundation holding the remaining 333.4M HBOT tokens in treasury. If you need to claim your tokens from the vesting contract, see [How to use your HBOT TokenVesting contract](https://hummingbot-foundation.notion.site/How-to-use-your-HBOT-TokenVesting-contract-1e653c0c510245a584b32f99ab347cd0).
+The vesting period for all HBOT token holders has now ended, including all CoinAlpha investors, Foundation team members, and CoinAlpha team members. Fully vested, HBOT's circulating supply stands at 652,652,203 HBOT, with the Foundation holding the remaining 347.3M HBOT tokens in treasury. If you need to claim your tokens from the vesting contract, see [How to use your HBOT TokenVesting contract](https://hummingbot-foundation.notion.site/How-to-use-your-HBOT-TokenVesting-contract-1e653c0c510245a584b32f99ab347cd0).
 
 From the start, the Hummingbot Foundation's goal has been to create a sustainable open source project that earns revenues from exchanges and pays community maintainers to build and maintain connectors to their platforms, as outlined in the original [Hummingbot Foundation whitepaper](../../../about/whitepaper.md).
 
@@ -30,8 +30,8 @@ In [State of the Foundation 2024](../state-of-the-foundation-2024/index.md), I r
 |-------------|----------------|----------------|------------|
 | 2022 | $423,392 | $612,052 | -$188,660 |
 | 2023 | $309,466 | $415,078 | -$105,613 |
-| 2024 | $389,908 | $421,423 | -$31,515 |
-| 2025 (thru Oct) | $412,769 | $308,310 | +$104,459 |
+| 2024 | $461,910 | $455,304 | +$6,606 |
+| 2025 (thru Oct) | $482,769 | $277,365 | +$205,404 |
 
 2025 has been a strong year for the Foundation due to:
 
