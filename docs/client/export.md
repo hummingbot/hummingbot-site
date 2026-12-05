@@ -32,4 +32,4 @@ Successfully exported trades to logs/trade_list.csv
 
 The CSV includes the exchange trade ID (`Id`), side, price, and amount for each exported fill. It does not include per-fill fees or the client order ID. The `Timestamp` column uses the Hummingbot process's local time and shows whole seconds without a timezone offset.
 
-If you need fee amounts, full execution timestamps, or account history beyond the current session, keep the exchange's execution records and reconcile them with the CSV.
+The client stores fill prices and amounts with up to six decimal places. Values with more precision are truncated before they reach the CSV. If you need exact prices or amounts, fees, full execution timestamps, or history beyond this session, keep the exchange's execution records and reconcile them with the CSV.
