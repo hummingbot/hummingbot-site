@@ -23,15 +23,15 @@ See live trading activity across all exchanges via our public dashboard:
 
 <div class="stat-grid">
   <a class="stat-card" href="https://reporting.hummingbot.org" target="_blank">
-    <span class="stat-value">$110B+</span>
+    <span class="stat-value">$60B+</span>
     <span class="stat-label">Total Trade Volume</span>
   </a>
   <a class="stat-card" href="https://reporting.hummingbot.org" target="_blank">
-    <span class="stat-value">132K+</span>
+    <span class="stat-value">134K+</span>
     <span class="stat-label">Hummingbot Instances</span>
   </a>
   <a class="stat-card" href="https://reporting.hummingbot.org" target="_blank">
-    <span class="stat-value">408</span>
+    <span class="stat-value">416</span>
     <span class="stat-label">Connectors</span>
   </a>
 </div>
