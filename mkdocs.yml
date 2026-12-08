@@ -341,7 +341,6 @@ nav:
     - Gemini: exchanges/gemini.md
     - GRVT: exchanges/grvt/index.md
     - HTX: exchanges/htx/index.md
-    - Injective: exchanges/injective.md
     - Jupiter & Solana Routers: exchanges/gateway/jupiter.md
     - Kalshi: exchanges/kalshi/index.md
     - Kraken: exchanges/kraken/index.md
