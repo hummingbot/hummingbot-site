@@ -25,14 +25,6 @@
 - **Binance referral link:** <https://accounts.binance.com/register?ref=CBWO4LU6>
 
 
-## 🏷 Broker Code
-
-Hummingbot identifies the orders it sends to Binance with the Hummingbot Foundation's broker code. The code is a prefix on each client order ID.
-
-- **Cost to you:** none. Hummingbot adds no fee on Binance. Binance pays the Foundation a share of the trading fees you already pay, out of its own revenue.
-- **Receiver:** Hummingbot Foundation.
-- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
-
 ## 🔑 How to Connect
 
 !!! tip

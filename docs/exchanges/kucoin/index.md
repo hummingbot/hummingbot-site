@@ -23,14 +23,6 @@
 - **Supported Countries**: <https://www.kucoin.com/support/10247584234521> 
 - **Kucoin referral link:** <https://www.kucoin.com/r/af/hummingbot>
 
-## 🏷 Broker Code
-
-Hummingbot identifies the orders it sends to KuCoin with the Hummingbot Foundation's broker code. The code is sent as the `KC-API-PARTNER` header on each request.
-
-- **Cost to you:** none. Hummingbot adds no fee on KuCoin. KuCoin pays the Foundation a share of the trading fees you already pay, out of its own revenue.
-- **Receiver:** Hummingbot Foundation.
-- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
-
 ## 🔑 How to Connect
 
 ### Generate API Keys

@@ -80,14 +80,6 @@ All **non-matching** requests over the **REST API** are rate limited per IP at a
 If the limit is crossed, a **`429 Too Many Requests`** response is returned.
 
 
-## 🏷 Broker Code
-
-Hummingbot names the Hummingbot Foundation's referral code in each spot and perpetual order it sends to Derive, which is how Derive's [API broker program](https://docs.derive.xyz/integrators/programs/api-broker-program) attributes volume.
-
-- **Cost to you:** none. Hummingbot adds no fee on Derive. Derive pays the Foundation a share of the trading fees you already pay, out of its own revenue.
-- **Receiver:** Hummingbot Foundation.
-- **Approval:** none needed. The code is a field in the signed order.
-
 ## 🔑 How to Connect
 
 ### Generate API Keys
