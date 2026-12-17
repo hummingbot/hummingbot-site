@@ -351,6 +351,7 @@ nav:
     - NDAX: exchanges/ndax.md
     - Pacifica: exchanges/pacifica/index.md
     - Pancakeswap: exchanges/gateway/pancakeswap.md
+    - PredictAsiaX: exchanges/predictasiax/index.md
     - Raydium: exchanges/gateway/raydium.md
     - Uniswap: exchanges/gateway/uniswap.md
   - Bounties: 
