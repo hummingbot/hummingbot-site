@@ -26,25 +26,32 @@
 
 ## 🏷 Builder Code
 
-Per **HGP-87**, Hummingbot uses Hyperliquid's [builder codes](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes) to attribute the orders it submits to the Hummingbot Foundation builder address `0x10BA451e6439Efc6a17dc20d21121Aa838100705`. How it's applied depends on what you run:
+Per **HGP-87**, Hummingbot uses Hyperliquid's [builder codes](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes) to attribute the orders it submits to the Hummingbot Foundation builder address `0x10BA451e6439Efc6a17dc20d21121Aa838100705`. The builder field is attached to every mainnet order. It is omitted on testnet and on vault orders.
 
-| You run | Builder fee | What it does |
-| ------- | ----------- | ------------ |
-| **Hummingbot client** | **0 bps** | Attribution only — every mainnet order is tagged as Hummingbot-originated, but **no builder fee** is charged. This is the default baked into the connector. |
-| **Condor AI Harness** | **1 bps** | A **1 bps builder fee** on fill notional goes to **Hummingbot Foundation** to support maintenance of Condor. |
+The builder fee is **1 bps of fill notional**, paid to the Hummingbot Foundation to support maintenance of Hummingbot and Condor. Hyperliquid only charges a builder fee that the account owner has approved, so what you pay depends on how you connect:
 
-### Hummingbot client (0 bps, attribution only)
+| How you connect | Builder fee | What happens |
+| --------------- | ----------- | ------------ |
+| **Arbitrum wallet key** (`arb_wallet` mode) | **1 bps** | The connector holds the account owner's key, so on startup it approves the builder code at a maximum of 1 bps if the account has not approved it yet. Orders then carry the 1 bps fee. |
+| **API wallet key** (`api_wallet` mode) | **0 bps** | An API (agent) wallet cannot approve a builder fee. Orders are attributed to Hummingbot and no builder fee is charged, unless the account owner approved the builder code elsewhere, for example in Condor. |
+| **Condor** | **1 bps** | You approve the builder code in your browser wallet when you connect (see below). |
 
-The Hummingbot connectors ([PR #8265](https://github.com/hummingbot/hummingbot/pull/8265)) attach the Foundation builder field to **every mainnet order automatically at a 0 bps fee rate** — you don't configure anything, and nothing extra is charged. The connector never invokes an approval action. The builder field is **omitted on testnet and on vault orders** by design.
+The connector never charges more than 1 bps, whatever maximum the account has approved. To trade without the builder fee, connect with an API wallet key: in Arbitrum wallet mode the connector approves the fee again whenever it starts and finds no approval.
 
-### Condor AI Harness (1 bps, funds Condor maintenance)
+### Arbitrum wallet mode (1 bps, approved by the connector)
+
+When you connect with your Arbitrum wallet private key, the connector checks the builder fee your account has approved for the Foundation address. If it is below 1 bps, the connector signs and submits Hyperliquid's `ApproveBuilderFee` action with a maximum fee rate of `0.01%`. This happens once; later sessions find the approval already in place. If Hyperliquid rejects the approval (for example, the account has not deposited yet), the connector logs the error, keeps trading with attribution at 0 bps, and tries again the next time it starts.
+
+### API wallet mode (0 bps, attribution only)
+
+When you connect with an API wallet key, the connector cannot approve a builder fee and does not ask you to. Orders carry the builder code at a 0 bps fee rate. If the account owner has already approved the builder code (for example by connecting the same account in Condor), orders carry the approved fee, up to 1 bps.
+
+### Condor (1 bps, approved in your wallet)
 
 When you connect Hyperliquid in **Condor**, you sign two messages with your wallet:
 
 1. **ApproveAgent** — authorizes a trade-only agent wallet that Condor generates. Your real private key never leaves your wallet.
-2. **ApproveBuilderFee** — approves the `0x10BA…705` builder code at a maximum of **1 bps**, so fills can carry the builder fee that funds Condor's upkeep.
-
-The 1 bps fee is enforced by the Hummingbot API image that Condor runs, not by your wallet — signing `ApproveBuilderFee` only authorizes the fee so fills can be attributed. Running the Hummingbot client directly remains **0 bps (attribution only)**.
+2. **ApproveBuilderFee** — approves the `0x10BA…705` builder code at a maximum of **1 bps**.
 
 ## 🔑 How to Connect
 
