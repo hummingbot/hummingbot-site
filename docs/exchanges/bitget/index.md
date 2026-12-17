@@ -23,6 +23,14 @@
 - **Supported Countries**: Not available
 - **Referral link:** <https://www.bitget.com/expressly?channelCode=v9cb&vipCode=26rr&languageType=0>
 
+## 🏷 Broker Code
+
+Hummingbot identifies the orders it sends to Bitget with the Hummingbot Foundation's broker code. The code is sent as the `X-CHANNEL-API-CODE` header on each order request.
+
+- **Cost to you:** none. Hummingbot adds no fee on Bitget. Bitget pays the Foundation a share of the trading fees you already pay, out of its own revenue.
+- **Receiver:** Hummingbot Foundation.
+- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
+
 ## 🔑 How to Connect
 
 ### Generate API Keys

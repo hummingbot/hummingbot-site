@@ -16,6 +16,16 @@
 - **Chain**: Solana
 - **Networks**: `mainnet-beta`, `devnet`
 
+## 🏷 Platform Fee
+
+Swaps that Gateway routes through Jupiter and DFlow carry a platform fee of **1 bps (0.01%)**, taken inside the route. It is the swap equivalent of the builder code on [Hyperliquid](../hyperliquid.md#builder-code).
+
+- **Cost to you:** 1 bps of the swap, taken in the input token, or in the output token when the fee wallet has no account for the input token. The amounts in a quote are already net of the fee. Neither router takes a share of it.
+- **Receiver:** Botcamp, at the Solana wallet `FwsdFh8oDUgoaJ6A6nfjrmN53JgzpdwDwqfjCc93g9Rx`.
+- **Approval:** none needed, and there is nothing to sign. The fee is part of the swap transaction.
+- **When no fee is taken:** if the fee wallet has no token account for either token in the swap, the swap goes through with no fee. A swap is never refused because of the fee.
+- **Titan:** swaps through Titan carry no platform fee.
+
 ## 🔑 How to Connect
 
 Jupiter operates on Solana networks.

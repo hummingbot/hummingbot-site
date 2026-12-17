@@ -20,6 +20,10 @@
 - **API Docs**: <https://xrpl.org/docs.html>
 - **Fees**: <https://xrpl.org/transfer-fees.html>
 
+## 🏷 Broker Code
+
+Hummingbot sends no broker or builder code on the XRP Ledger and charges no fee. Orders carry only the `hbot` prefix in their client order ID, which is used to track them locally.
+
 ## 🔑 How to Connect
 
 ### Create and fund a XRPL Wallet

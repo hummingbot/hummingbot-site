@@ -25,6 +25,14 @@
 - **Gate.io referral link:** <https://www.gate.io/referral/invite/HBOTGATE_0_103>
 
 
+## 🏷 Broker Code
+
+Hummingbot identifies the orders it sends to Gate.io with the Hummingbot Foundation's broker code. The code is sent as the `X-Gate-Channel-Id` header on each request.
+
+- **Cost to you:** none. Hummingbot adds no fee on Gate.io. Gate.io pays the Foundation a share of the trading fees you already pay, out of its own revenue.
+- **Receiver:** Hummingbot Foundation.
+- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
+
 ## 🔑 How to Connect
 
 ### Generate API Keys

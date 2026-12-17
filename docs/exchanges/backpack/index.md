@@ -19,6 +19,14 @@
 - **CoinGecko**: <https://www.coingecko.com/en/exchanges/backpack-exchange>
 - **Fees**: <https://support.backpack.exchange/exchange/trading/trading-fees>
 
+## 🏷 Broker Code
+
+Hummingbot identifies the orders it sends to Backpack with the Hummingbot Foundation's broker code. The code is sent as the `X-BROKER-ID` header on each request.
+
+- **Cost to you:** none. Hummingbot adds no fee on Backpack. Backpack pays the Foundation a share of the trading fees you already pay, out of its own revenue.
+- **Receiver:** Hummingbot Foundation.
+- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
+
 ## 🔑 How to Connect
 
 ### Generate API Keys

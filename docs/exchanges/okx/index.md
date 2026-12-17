@@ -23,6 +23,14 @@
 - **Fees**: <https://www.okx.com/fees>
 - **OKX referral link:** <https://www.okx.com/join/1931920269>
 
+## 🏷 Broker Code
+
+Hummingbot identifies the orders it sends to OKX with the Hummingbot Foundation's broker code. The code is attached to each order.
+
+- **Cost to you:** none. Hummingbot adds no fee on OKX. OKX pays the Foundation a share of the trading fees you already pay, out of its own revenue.
+- **Receiver:** Hummingbot Foundation.
+- **Approval:** none needed. The code is attached automatically to spot and perpetual orders.
+
 ## 🔑 How to Connect
 
 ### Generate API Keys
