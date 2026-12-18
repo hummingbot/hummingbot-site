@@ -1,17 +1,16 @@
 ## How to Run Scripts
 
-Configurable V2 scripts use a YAML file in `conf/scripts/`:
+Use the script name to create a configuration, then start the script with the saved YAML filename. These steps use the bundled `log_price_example.py` script.
 
-```shell
-create --v2-config [SCRIPT_NAME]
-start --v2 [CONFIG_FILE_NAME.yml]
-```
+1. Run `create --v2-config log_price_example` and answer the prompts. Autocomplete suggests configurable scripts from `scripts/` without the `.py` extension.
+2. Save the configuration as `prices.yml` or choose another unused filename.
+3. Run `start --v2 prices.yml`, using the name you saved. Autocomplete suggests YAML files from `conf/scripts/`, including the `.yml` extension.
 
 See [Configuration Files](../../client/config-files.md) and [Start and Stop Strategy](../../client/start-stop.md).
 
 ## Scripts in `/scripts`
 
-Sample scripts ship in the repository root [`/scripts`](https://github.com/hummingbot/hummingbot/tree/master/scripts) folder. Only files in that **root** directory are picked up by the client autocomplete for `create --v2-config` and `start --v2`.
+Sample scripts ship in the repository root [`/scripts`](https://github.com/hummingbot/hummingbot/tree/master/scripts) folder.
 
 The following scripts are present in current releases (names without `.py` for `create --v2-config`):
 
@@ -46,4 +45,4 @@ The following scripts are present in current releases (names without `.py` for `
 
 Additional teaching examples may live under [`controllers/generic/examples/`](https://github.com/hummingbot/hummingbot/tree/master/controllers/generic/examples) as controllers, not as top-level scripts.
 
-To use a new script in the client, place the `.py` file in the instance `scripts/` directory (or the repo `scripts/` folder when developing from source).
+Place a new configurable script directly in your instance’s `scripts/` directory before launching the client. If you added the file while the client was running and it does not appear in `create --v2-config` completions, restart the client so it can discover the script.
