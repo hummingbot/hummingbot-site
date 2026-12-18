@@ -1,3 +1,6 @@
+!!! warning "Connector Removed"
+    The **Injective** connectors (`injective_v2` and `injective_v2_perpetual`) were removed from Hummingbot in [PR #8597](https://github.com/hummingbot/hummingbot/pull/8597) (v2.19.0). This page is kept for historical reference.
+
 ## 🛠 Connector Info
 
 - **Exchange Type**: Decentralized Exchange (**DEX**)
