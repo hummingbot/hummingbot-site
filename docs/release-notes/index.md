@@ -1,6 +1,16 @@
 We generally release a new version of Hummingbot **every month**. See below for information about each release.
 
 
+## [2.19.0](2.19.0.md)
+
+*Release date to be confirmed*
+
+| Repository | Description | GitHub Release | DockerHub Release |
+|------------|-------------|----------------|-------------------|
+| [Hummingbot](https://github.com/hummingbot/hummingbot) | Core Client | [`v2.19.0`](https://github.com/hummingbot/hummingbot/releases/tag/v2.19.0) | [`version-2.19.0`](https://hub.docker.com/r/hummingbot/hummingbot/tags?name=version-2.19.0) |
+| [Gateway](https://github.com/hummingbot/gateway) | DEX Middleware | [`v2.19.0`](https://github.com/hummingbot/gateway/releases/tag/v2.19.0) | [`version-2.19.0`](https://hub.docker.com/r/hummingbot/gateway/tags?name=version-2.19.0) |
+
+
 ## [2.18.0](2.18.0.md)
 
 *Released November 20, 2026*
