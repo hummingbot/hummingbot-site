@@ -119,9 +119,9 @@ Log into [app.grvt.io](https://app.grvt.io/) and open the **API Keys** page from
 Your three credentials will look like this:
 
 ```text
-API Key:            3BAXW9pabYw1SjIsWQ7ELxPllYz
-Secret Private Key: 0x62e2af3b07a3b05571bab9355f534023174303cc6f2ef37ed080fb66006db5c3
-Trading ID:         2243231355541970
+API Key:            <your-grvt-api-key>
+Secret Private Key: 0x<your-64-hex-character-private-key>
+Trading ID:         <your-trading-sub-account-id>
 ```
 
 ### Step 2: Connect inside Hummingbot
