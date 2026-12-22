@@ -125,6 +125,7 @@ Providers include:
 * [Ankr](https://www.ankr.com/) **(current default)**
 * [Alchemy](https://www.alchemy.com/)
 * [Blockdaemon](https://www.blockdaemon.com/)
+* [Chainstack](https://chainstack.com/)
 * [Infura](https://www.infura.io/)
 * [Pocket Network](https://www.pokt.network/)
 
