@@ -23,7 +23,7 @@
 
 Lighter's [partner attribution](https://docs.lighter.xyz/developers/integration-guides/partner-attribution) lets an order name an integrator account, the equivalent of a builder code. Hummingbot names the Hummingbot Foundation's Lighter account, index `734601`, on spot and perpetual orders so that Lighter can count the volume traded through Hummingbot. This applies on mainnet only.
 
-**Hummingbot charges no integrator fee on Lighter today.** The code is used for attribution only.
+**Hummingbot charges no integrator fee on Lighter.** The code is used for attribution only: every order carries an integrator fee of zero.
 
 Lighter rejects an order that names an integrator the account has not approved, so the connector sets up the approval itself:
 
@@ -36,7 +36,7 @@ Things to know:
 - **Cost:** none. A zero-fee approval cannot be used to charge you.
 - **Revoking:** an approval can be revoked on Lighter at any time. The connector sends the zero-fee approval again the next time it starts and finds none.
 - **Slot limit:** a Lighter account can approve at most four integrators. If yours is full, the approval fails, the connector logs a warning, and your orders are sent without the code.
-- **Existing approvals:** the connector never replaces an approval that already exists. If your account has approved a non-zero maximum fee for the Foundation's account, orders carry the lower of that maximum and 1 bps, and only on Premium, Plus or Builder accounts. Lighter does not allow integrator fees on Standard accounts.
+- **Existing approvals:** the connector never replaces an approval that already exists. If your account has approved a non-zero maximum fee for the Foundation's account, orders still carry a fee of zero.
 - **Referral rewards:** this does not change your Lighter referral. Lighter excludes only trades that carry a non-zero integrator fee from referral kickbacks.
 
 ## 🔑 How to Connect
