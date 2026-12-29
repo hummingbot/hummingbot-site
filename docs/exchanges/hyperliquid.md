@@ -223,6 +223,8 @@ To find available HIP-3 markets, use the Hyperliquid API or search the [Hyperliq
 - Monitor funding rates and liquidation parameters, as these are set by individual market deployers
 - Verify the trading pair is correctly configured using the Hyperliquid API before running strategies
 
+At constant exposure, multiply the position’s notional by the sum of the signed hourly rates (as decimals) to calculate net funding paid by longs. On `xyz:NVDA`, longs paid in 27 of 48 hourly settlements and received in 21 (December 18, 2026 at 21:00 through December 20 at 20:00, New York time). For 10,000 USD of exposure, the 6.16 USD paid and 8.60 USD received give [a net receipt of about 2.44 USD](https://docs.feel.cash/perps/fees-and-funding#weekend-funding-on-stock-perps). With variable exposure, calculate each hourly payment separately.
+
 For more details, see the [Hyperliquid HIP-3 documentation](https://hyperliquid.gitbook.io/hyperliquid-docs). 
 
 ## 🕯 Spot Candles Feed
