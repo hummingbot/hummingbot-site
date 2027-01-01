@@ -45,7 +45,7 @@ After this 4-week test period, we expect to go live with the first wave of liqui
 
 #### Improve maintenance of exchange connectors
 
-Building and maintaining exchange connectors is one of the most time-consuming aspects of our project. Hummingbot's architectural philosophy is to decouple exchange connectors from trading strategies, which allows us and our community to develop strategies without worrying about the idiosyncrasies of how they will run on different exchanges. To enable this level of abstraction, Hummingbot exchange connectors do a lot of heavy lifting (see this forum post for more details).
+Building and maintaining exchange connectors is one of the most time-consuming aspects of our project. Hummingbot's architectural philosophy is to decouple exchange connectors from trading strategies, which allows us and our community to develop strategies without worrying about the idiosyncrasies of how they will run on different exchanges. To enable this level of abstraction, Hummingbot exchange connectors do a lot of heavy lifting.
 
 In late 2019, we started a program to reward external developers for building connectors. Today, developers from all over the world in places such as Cyprus, Nigeria, Russia, and Silicon Valley are building Hummingbot connectors for gate.io, Kucoin, Bitfinex, and HitBTC, respectively. This model enables our core team to focus on larger-scale changes to the codebase, while our extended team of external developers can earn meaningful bounties for building and maintaining exchange connectors. We plan on utilizing this model going forward for all future Hummingbot connectors.
 
