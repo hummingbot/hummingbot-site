@@ -12,13 +12,13 @@ tags:
 
 ![cover](cover.webp)
 
-Nearly three months have passed since the launch of [Miner](https://miner.hummingbot.io). We are thrilled to witness the enthusiastic participation and fierce competition among many miners in our liquidity mining program.  
+Nearly three months have passed since the launch of Miner. We are thrilled to witness the enthusiastic participation and fierce competition among many miners in our liquidity mining program.  
 
 In this post, we introduce Neohowie, a consistent ranker in our Weekly Top 10. Beginning his crypto journey in 2015, he has gained significant insights into market making through our liquidity mining program. Let's explore his journey!
 
 <!-- more -->
 
-**Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of hummingbot.io. Hummingbot neither guarantees nor claims to guarantee profits.**
+**Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of Hummingbot. Hummingbot neither guarantees nor claims to guarantee profits.**
 
 ### Can you share how you started in crypto trading?
 
@@ -84,10 +84,8 @@ For beginners, my advice is to start small but start. Having some investment in 
 
 ### Learn More
 
-- [Hummingbot Miner's app](https://miners.hummingbot.io): current liquidity mining campaigns
-- [Hummingbot Help Center](https://support.hummingbot.io/)
 - [Liquidity mining free trainings](https://www.eventbrite.com/e/learn-to-use-hummingbot-crypto-market-making-live-training-session-tickets-100968806418)
 - [Liquidity mining whitepaper](https://coinalpha.com/liquidity-mining-policy)
 
 
-For exchanges and projects interested in learning more about liquidity mining, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and projects interested in learning more about liquidity mining, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).

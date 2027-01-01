@@ -72,7 +72,7 @@ Hummingbot has formed strategic alliances with several well-known decentralized 
 
 We’re establishing partnerships with additional cryptocurrency exchanges (both centralized and decentralized) to integrate with Hummingbot. We’re also seeking out crypto funds and token issuers who are interested in professional deployments of Hummingbot.
 
-If this is you and you’d like to work with us, please contact: [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+If this is you and you’d like to work with us, please contact: [operations@hummingbot.org](mailto:operations@hummingbot.org).
 
 ### About us
 

@@ -26,7 +26,7 @@ Vik embarked on her Bitcoin journey in December 2017, purchasing at the market p
 
 <!-- more -->
 
-**Disclaimer: The following interview does not constitute financial advice. The opinions expressed are solely those of the interviewee and do not reflect the views of hummingbot.io. Hummingbot does not promise or guarantee any profits.**
+**Disclaimer: The following interview does not constitute financial advice. The opinions expressed are solely those of the interviewee and do not reflect the views of Hummingbot. Hummingbot does not promise or guarantee any profits.**
 
 ### Can you share a bit about your background?
 

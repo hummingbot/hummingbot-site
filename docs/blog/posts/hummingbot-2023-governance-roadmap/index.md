@@ -80,7 +80,7 @@ Currently, HBOT trades only on [Uniswap](https://uniswap.org/), where are there 
 
 Since the main use case for Hummingbot is to earn rewards by providing liquidity, we believe that it would make sense to incentive the community to improve HBOT liquidity with HBOT rewards, as it would spur Hummingbot usage.
 
-In Q1 2023, we plan to engage with centralized exchanges to make the HBOT token more widely available and liquid. Afterwards, we will work with [Hummingbot Miner](https://miner.hummingbot.io/), [dMiner](https://dminer.hummingbot.io/) and other platforms to reward the community for providing HBOT liquidity across both centralized and decentralized exchanges.
+In Q1 2023, we plan to engage with centralized exchanges to make the HBOT token more widely available and liquid. Afterwards, we will work with Hummingbot Miner, dMiner and other platforms to reward the community for providing HBOT liquidity across both centralized and decentralized exchanges.
 
 **Sub-goals:**
 

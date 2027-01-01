@@ -69,14 +69,14 @@ Hummingbot Miners were accounting for a meaningful amount of volume for Harmony 
 
 With the help of our early adopters and miners, we were able to uncover system issues and resolve them in the first month of the platform.  **We are also pleased to announce that the KuCoin liquidity mining platform is coming out of beta starting the month of March 2021!**
 
-Bring on the new campaigns!!  Issuers with token listings on KuCoin, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io) for more information.
+Bring on the new campaigns!!  Issuers with token listings on KuCoin, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org) for more information.
 
 New campaigns announcing and launching soon, stay tuned!
 
 
 ## Hummingbot Miner app updates
 
-We are continually working to improve the [Humminbot Miner](https://miner.hummingbot.io) app and on providing users with a great experience that enables them to optimize their trading and participation in liquidity mining.  Below are some recent features we rolled out in February:
+We are continually working to improve the Humminbot Miner app and on providing users with a great experience that enables them to optimize their trading and participation in liquidity mining.  Below are some recent features we rolled out in February:
 
 ### More native token payout integrations
 
@@ -118,7 +118,7 @@ We have a number of improvements currently in the works:
 
 - Public API: several of our users have commented that they would like access to campaign stats and rewards data, to enable them to integrate this data to their trading bots.  We are also integrating the Hummingbot client to interact with this data, to have a seamless integration for Hummingbot miners and bot users.  We already have the initial version of this deployed and will be releasing publicly in the near future!
 
-**Do you have any suggested features or improvements?  Let us know!  Email our [Hummingbot miner team](mailto:miner@hummingbot.io) or chat with us on [discord](https://discord.hummingbot.io).**
+**Do you have any suggested features or improvements?  Let us know!  Email our [Hummingbot miner team](mailto:operations@hummingbot.org) or chat with us on [discord](https://discord.gg/hummingbot).**
 
 
 ## Platform stats
@@ -232,7 +232,7 @@ There was a range across campaigns, which can be seen in the following charts:
 *(Note: last data point is partial week data as of February 28, 2021 - 6 days)*
 
 
-🏛 **Token issuers**: contact the team at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io) to learn more about running liquidity mining campaigns on Kucoin, Binance.com, or to suggest the next exchange for us to integrate with!
+🏛 **Token issuers**: contact the team at [operations@hummingbot.org](mailto:operations@hummingbot.org) to learn more about running liquidity mining campaigns on Kucoin, Binance.com, or to suggest the next exchange for us to integrate with!
 
-🏦 **Exchanges**: contact [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io) if you’d like to bring Hummingbot and liquidity mining to your exchange!
+🏦 **Exchanges**: contact [operations@hummingbot.org](mailto:operations@hummingbot.org) if you’d like to bring Hummingbot and liquidity mining to your exchange!
 

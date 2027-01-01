@@ -85,7 +85,7 @@ AMMs really blew up when protocols like [Balancer](https://balancer.finance/) an
 
 ![](image2.jpg)
 
-[Hummingbot Miner](https://miners.hummingbot.io) is our platform where we enable token issuers and exchanges to fund rewards pools that can be earned by market makers and traders for providing liquidity and order book depth for specific tokens. Unlike the AMMs, our platform is not a smart contract protocol; it is trading data infrastructure that enables _**liquidity mining on centralized exchanges.**_
+Hummingbot Miner is our platform where we enable token issuers and exchanges to fund rewards pools that can be earned by market makers and traders for providing liquidity and order book depth for specific tokens. Unlike the AMMs, our platform is not a smart contract protocol; it is trading data infrastructure that enables _**liquidity mining on centralized exchanges.**_
 
 > Hummingbot Miners brings liquidity mining to many more issuers, exchanges, and trading pairs; the tokens do not have to be ERC20 tokens, we can run liquidity mining campaigns for any token pair listed on a centralized exchange.  _**Hummingbot Miner can cover a lot more of the market.**_
 
@@ -118,7 +118,7 @@ Score card: Hummingbot Miner 2, AMMs 2
 
 ##### Yields
 
-Hummingbot Miner is still relatively new and a more complex system for users to participate in.  As a result, the number of liquidity miners as well as assets deployed are still limited.  On the other hand, AMM liquidity mining has seen a big boom with lots of liquidity providers participating and supplying assets.  As a result, yields for AMM liquidity mining have been falling, while yields for Hummingbot Miner remain considerably higher.  To compare currently available yields, check out [Hummingbot Miner](https://miners.hummingbot.io) and [CoinMarketCap yield farming](https://coinmarketcap.com/yield-farming/).
+Hummingbot Miner is still relatively new and a more complex system for users to participate in.  As a result, the number of liquidity miners as well as assets deployed are still limited.  On the other hand, AMM liquidity mining has seen a big boom with lots of liquidity providers participating and supplying assets.  As a result, yields for AMM liquidity mining have been falling, while yields for Hummingbot Miner remain considerably higher.  To compare currently available yields, check out Hummingbot Miner and [CoinMarketCap yield farming](https://coinmarketcap.com/yield-farming/).
 
 > **Yields for Hummingbot Miner currently exceed the yields available in AMM liquidity mining.**
 
@@ -147,8 +147,7 @@ We are continually adding new exchanges and new token issuers to our platform, s
 
 To learn more about liquidity mining, see below:
 
-- [Hummingbot discord community and 24/7 support](https://discord.hummingbot.io)
-- [Hummingbot Miner’s app: current liquidity mining campaigns](https://miner.hummingbot.io/markets)
+- [Hummingbot discord community and 24/7 support](https://discord.gg/hummingbot)
 - [Hummingbot quick start](../quickstart-dashboard/index.md)
 - [Liquidity mining quick start](../introducing-liquidity-mining-a-marketplace-for-market-makers/index.md)
 - Follow [@hummingbot_io](https://twitter.com/hummingbot_io) on Twitter and sign-up for our [our newsletter](https://hummingbot.substack.com/) to stay up to date on new campaigns and product developments

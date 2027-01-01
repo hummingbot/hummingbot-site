@@ -20,7 +20,7 @@ Join us as we delve into David's experiences and gather insights from his tradin
 
 <!-- more -->
 
-*Disclaimer: This is not financial advice. The opinions expressed in this interview are solely those of the interviewee and do not reflect the views of hummingbot.io. Hummingbot does not guarantee or claim to ensure profits for all users.*
+*Disclaimer: This is not financial advice. The opinions expressed in this interview are solely those of the interviewee and do not reflect the views of Hummingbot. Hummingbot does not guarantee or claim to ensure profits for all users.*
 
 ### David, how has your experience been so far with Hummingbot?
 
@@ -78,6 +78,6 @@ The primary lesson is to avoid greed. Crypto trading requires the same disciplin
 
 Earn rewards by [installing Hummingbot](https://github.com/hummingbot/hummingbot) and registering for the program.
 
-Join the conversation on [Discord](http://discord.hummingbot.io).
+Join the conversation on [Discord](https://discord.gg/hummingbot).
 
 Follow us on [Twitter](https://twitter.com/hummingbot_io).

@@ -65,7 +65,7 @@ Today, the Harmony community spans the globe. Reflecting the highly technical na
 
 Starting in a few weeks, anyone eligible to trade ONE can earn extra ONE tokens by market making on Binance as well as other exchanges where ONE may trade. Please sign up here in order to be notified when the program commences.
 
-For token issuers interested in Liquidity Bounties, please visit [this page](https://miner.hummingbot.io/) or email us at [partnerships@coinalpha.com](mailto:partnerships@coinalpha.com) for more information.
+For token issuers interested in Liquidity Bounties, please email us at [partnerships@coinalpha.com](mailto:partnerships@coinalpha.com) for more information.
 
 ## Important disclaimer
 
@@ -89,6 +89,5 @@ For additional terms related to the sharing and use of your data, please review 
 
 - CoinAlpha’s Privacy Policy 
 - [Hummingbot Apache License 2.0](https://github.com/CoinAlpha/hummingbot/blob/master/LICENSE)
-- [Hummingbot Website Terms of Use](https://www.hummingbot.io/terms.pdf)
 - Each Token Issuer’s respective Privacy Policy that relates to your use of Hummingbot
 

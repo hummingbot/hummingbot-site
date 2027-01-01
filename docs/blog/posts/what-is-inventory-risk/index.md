@@ -230,9 +230,9 @@ See you all next week.
 
 If you want to learn more, make sure to follow our blog updates for new articles every week.
 
-While you wait for the next post, remember to join our [Discord server](https://discord.hummingbot.io/), a place where our community talks about **market making** and **arbitrage**, and all the possible ways you can use Hummingbot to improve your trading strategies.
+While you wait for the next post, remember to join our [Discord server](https://discord.gg/hummingbot), a place where our community talks about **market making** and **arbitrage**, and all the possible ways you can use Hummingbot to improve your trading strategies.
 
-Also, if there is any specific topic you want us to cover on the Hummingbot Academy, contact our team on Discord, or send an email to [academy@hummingbot.io](mailto:academy@hummingbot.io).
+Also, if there is any specific topic you want us to cover on the Hummingbot Academy, contact our team on Discord, or send an email to [operations@hummingbot.org](mailto:operations@hummingbot.org).
 
 See you soon, and I wish you all a profitable trading session!
 

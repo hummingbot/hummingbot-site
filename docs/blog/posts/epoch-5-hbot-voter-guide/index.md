@@ -119,7 +119,7 @@ Here are the Core Strategies nominees for Epoch 5:
 - [Cross-Exchange Market Making](../../../strategies/v1-strategies/cross-exchange-market-making.md) (Epoch 4 Core)
 - [Cross-Exchange Mining](../../../strategies/v1-strategies/cross-exchange-mining.md)
 - [Hedge](../../../strategies/v1-strategies/hedge.md)
-- [Liquidity Mining](../../../strategies/v1-strategies/liquidity-mining.md)
+- [Liquidity Mining](../../../strategies/v1-strategies/liquidity-mining.md) (since removed)
 - [Perpetual Market Making](../../../strategies/v1-strategies/perpetual-market-making.md)
 - [Pure Market Making](../../../strategies/v1-strategies/pure-market-making.md) (Epoch 4 Core)
 - [Spot Perpetual Arbitrage](../../../strategies/v1-strategies/spot-perpetual-arbitrage.md)

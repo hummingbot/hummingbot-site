@@ -18,7 +18,7 @@ In this post, we're excited to introduce Dominator008, who clinched the **#1** s
 
 <!-- more -->
 
-*Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of hummingbot.io. Hummingbot does not guarantee or claim to guarantee profits.*
+*Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of Hummingbot. Hummingbot does not guarantee or claim to guarantee profits.*
 
 ![](image1.jpeg)
 

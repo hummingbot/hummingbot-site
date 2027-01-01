@@ -16,7 +16,7 @@ Today, [Hummingbot](https://github.com/hummingbot/hummingbot) has become the lea
 
 <!-- more -->
 
-However, this is possible only because of [Hummingbot Miner](https://miner.hummingbot.io), the liquidity mining platform where Hummingbot users can run market making bots to earn token rewards. For token projects, Miner provides a more efficient, transparent, and community-based liquidity solution compared to hiring a market maker. For Hummingbot users, Miner allows them to earn higher yields than anywhere else in crypto. For us as a company, the fees earned from exchanges and projects who utilize the Miner platform sustain the development and maintenance of the Hummingbot open source project.
+However, this is possible only because of Hummingbot Miner, the liquidity mining platform where Hummingbot users can run market making bots to earn token rewards. For token projects, Miner provides a more efficient, transparent, and community-based liquidity solution compared to hiring a market maker. For Hummingbot users, Miner allows them to earn higher yields than anywhere else in crypto. For us as a company, the fees earned from exchanges and projects who utilize the Miner platform sustain the development and maintenance of the Hummingbot open source project.
 
 Since launch in March 2020, Hummingbot Miner has paid out $640k+ in rewards to 2000+ users. These users, which include both individual and professional market makers, earned these rewards by providing liquidity to top tokens like Avalanche (AVAX), NEM (XEM), Algorand (ALGO), and Solana (SOL).
 
