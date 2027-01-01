@@ -23,7 +23,7 @@ Originally a simple market making bot that only supported a few exchanges, today
 
 ![](image_1.jpg)
 
-With hundreds of daily active users who [generate millions in volume](https://p.datadoghq.com/sb/a96a744f5-a15479d77992ccba0d23aecfd4c87a52) and [provide liquidity to many tokens](https://miners.hummingbot.io/), the Hummingbot community is a small but powerful global army of quant traders and developers who use and maintain this shared community-owned codebase.
+With hundreds of daily active users who [generate millions in volume](https://p.datadoghq.com/sb/a96a744f5-a15479d77992ccba0d23aecfd4c87a52) and provide liquidity to many tokens, the Hummingbot community is a small but powerful global army of quant traders and developers who use and maintain this shared community-owned codebase.
 
 Hummingbot has evolved from a simple market market making bot into a extensible software framework that allows you to build and execute powerful, cross-venue algorithmic trading strategies. 
 

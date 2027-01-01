@@ -73,7 +73,3 @@ hanging_order_enabled: True
 ![](../../../assets/img/max_order_hanging_order.gif)
 
 The hanging orders were not canceled and were only refreshed when `max_order_age` was triggered.
-
-### Why max order age is important in liquidity mining?
-
-Suppose you are participating in the `HARD-USDT` campaign with an order refresh time of 30 minutes. Max order age refreshes depending on what you set it on as long as it is lower than the order refresh time. When participating in liquidity mining, outstanding orders that reach the 30-minute mark are not subject to rewards. Therefore, it is best to use the parameter to refresh the orders' age to be eligible for rewards.

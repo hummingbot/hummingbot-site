@@ -53,7 +53,7 @@ We release a new version of Hummingbot every 4 weeks, and we are constantly impr
 
 ![](discord.png)
 
-We have created a new Developers section on our [Discord chat server](https://discord.hummingbot.io) with channels for different topics. Please ask your technical questions there, and our team will do our best to get them answered!
+We have created a new Developers section on our [Discord chat server](https://discord.gg/hummingbot) with channels for different topics. Please ask your technical questions there, and our team will do our best to get them answered!
 
 ### Developer Hub (coming soon!)
 

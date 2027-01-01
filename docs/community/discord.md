@@ -41,7 +41,7 @@ Our Discord server is organized into several categories to help you navigate and
 
 **🎓 Botcamp**: Public and private channels for users of [Hummingbot Botcamp](https://www.botcamp.xyz), a third-party education and certification platform that offers structured learning paths for algorithmic trading
 
-**⛏️ Miner Platform**: Dedicated channels for users of [Hummingbot Miner](https://miner.hummingbot.io), a third-party rewards platform, where users can earn rewards for running Hummingbot strategies on participating centralized exchanges
+**⛏️ Miner Platform**: Dedicated channels for users of Hummingbot Miner, a third-party rewards platform, where users can earn rewards for running Hummingbot strategies on participating centralized exchanges
 
 ## Discord Roles
 

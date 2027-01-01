@@ -19,7 +19,7 @@ The first four campaigns go live at 12.00am UTC March 3, 2020 for a subset of ou
 - Zcoin
 - Zilliqa
 
-These initial campaigns will reward participants for trading in eligible tokens on [Binance.com](https://binance.com).  For up-to-date campaign terms and participation details, please go to the [Hummingbot Miner's app](https://miners.hummingbot.io) or [Documentation Site: Active Campaigns](https://miner.hummingbot.io/markets).
+These initial campaigns will reward participants for trading in eligible tokens on [Binance.com](https://binance.com).  For up-to-date campaign terms and participation details, please go to the Hummingbot Miner's app or Documentation Site: Active Campaigns.
 
 Rewards will be paid out weekly based on weekly periods beginning on Tuesdays 12.00am GMT through the following Tuesday.
 
@@ -33,7 +33,7 @@ Rewards will be paid out weekly based on weekly periods beginning on Tuesdays 12
 
 #### Liquidity mining is open to everyone¹
 
-Even novice traders or non-technical users can simply download [Hummingbot](https://hummingbot.io), configure the trading parameters, begin market-making and earning liquidity mining rewards in only a few minutes.  Hummingbot, which is a free, open-source, and easy to use market making trading bot, was created to open up the world of market making and algorithmic trading to the general public.
+Even novice traders or non-technical users can simply download [Hummingbot](https://hummingbot.org), configure the trading parameters, begin market-making and earning liquidity mining rewards in only a few minutes.  Hummingbot, which is a free, open-source, and easy to use market making trading bot, was created to open up the world of market making and algorithmic trading to the general public.
 
 #### Liquidity mining returns
 
@@ -41,7 +41,7 @@ While ultimately the market and level of participation will determine how much r
 
 > **"Are those returns real?? They look really high..."**  *General feedback from users during testing period*
 
-When we launched our testnet platform and ran an open testing period over the month of February, we received a lot of feedback from early participants that returns on [Hummingbot Miners](https://miners.hummingbot.io) looked way too high and didn't seem to make sense.
+When we launched our testnet platform and ran an open testing period over the month of February, we received a lot of feedback from early participants that returns on Hummingbot Miners looked way too high and didn't seem to make sense.
 
 During the open testing period, since we were not yet paying out real rewards, participation was lower than what we would expect once we actually launch.  As a result, return figures were very high, in some cases, seemingly absurdly high.
 
@@ -61,14 +61,14 @@ Initially, if participation is low, liquidity mining returns have the potential 
 
 #### Calculation methodology
 
-Returns are shown on [Hummingbot Miners](https://miners.hummingbot.io) real-time, using the average of eligible open order volume over the most recently past one hour.  *Note that this figure is a historical figure since it is based on past data, even though it is as recent and up-to-date as possible.*
+Returns are shown on Hummingbot Miners real-time, using the average of eligible open order volume over the most recently past one hour.  *Note that this figure is a historical figure since it is based on past data, even though it is as recent and up-to-date as possible.*
 
 The miners app shows the returns on an annualized basis, so that the returns can be compared with returns for other return alternatives such as lending or staking.  The calculation for annualizing the returns is as follows:
 
 ![](annualized-return.png)
 
 To find out more about how annual returns are calculated, please see this [sample calculations spreadsheet](https://bit.ly/liquidityminingcalc):
-- **Liquidity Mining Dashboard** tab: sample of how the returns on the [Hummingbot Miner](https://miners.hummingbot.io) are calculated
+- **Liquidity Mining Dashboard** tab: sample of how the returns on the Hummingbot Miner are calculated
 - **Liquidity Mining Rewards** tab: sample order book and how individual rewards for miners are calculated, showing the impact of order spreads as well as relative order sizes
 
 You can also read more about calculation methodology in the blog [Demystifying Liquidity Mining Rewards](../demystifying-liquidity-mining-rewards/index.md).
@@ -78,15 +78,15 @@ You can also read more about calculation methodology in the blog [Demystifying L
 
 1. Install [Hummingbot](https://hummingbot.org) and configure it to trade in Binance.com
 2. Create **read-only** API keys for your Binance account
-3. Sign up and register on [Hummingbot miners](https://miners.hummingbot.io)
+3. Sign up and register on Hummingbot miners
     - Connect your Ethereum wallet (where rewards are to be paid)
-    - In the [Settings](https://miners.hummingbot.io/settings) tab, enter you read-only Binance API keys to register and log your trading activity
-4. Track your token rewards on the [Activity](https://miners.hummingbot.io/activity)
+    - In the Settings tab, enter you read-only Binance API keys to register and log your trading activity
+4. Track your token rewards on the Activity tab
 
 
 ### Hummingbot Miners App
 
-Welcome to the new [Hummingbot Miners](https://miners.hummingbot.io) app!! The site is live at [https://miners.hummingbot.io](https://miners.hummingbot.io).
+Welcome to the new Hummingbot Miners app!!
 
 This app will be the place to go for:
 
@@ -104,13 +104,6 @@ The homepage shows the currently live campaigns and current activity for each ca
 
 ![](miners-dashboard-labels.png)
 
-### Learn more
-
-- [Hummingbot Miner app](https://miners.hummingbot.io)
-- [Active campaigns](https://miner.hummingbot.io/markets)
-- [Hummingbot Help Center](https://support.hummingbot.io/miner/)
-
-
 ### Important notes and disclaimers
 
 The content of this Site does not constitute investment, financial, legal, or tax advice: none of the information contained on this Site constitutes a recommendation, solicitation, or offer to buy or sell any digital assets, securities, options, or other financial instruments or other assets, or to provide any investment advice or service.
@@ -121,7 +114,7 @@ Please review the [Liquidity Mining Policy](https://coinalpha.com/liquidity-mini
 2. **No guarantee of profit**: CoinAlpha does not claim that liquidity mining and participation in liquidity mining campaigns will be profitable, however measured, for the user.
 
 
-For exchanges and projects who would like to learn more about liquidity mining, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and projects who would like to learn more about liquidity mining, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).
 
 
 

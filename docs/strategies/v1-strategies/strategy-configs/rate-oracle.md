@@ -59,10 +59,6 @@ Change the default setting in `conf_client.yml` to GBP (Great Britain Pound). Th
 
 ![](../../../assets/img/rate-oracle-balance.png)
 
-The conversion also shows up during the `status` command for the `liquidity_mining` strategy. Under the `Miner` section.
-
-![](../../../assets/img/oracle-status.png)
-
 The conversion shows up when using the `pnl` command.
 
 ![ ](../../../assets/img/oracle-pnl.png)

@@ -38,5 +38,5 @@ For additional information, please navigate to the following pages:
 - [KuCoin](https://www.kucoin.com)
 - [KuCoin’s telegram](https://t.me/KuCoin_Exchange)
 
-> 🏛 **Token issuers**: if your token is listed on KuCoin or on [any of the exchanges](../../../exchanges/index.md) that Hummingbot is integrated with, please contact the team at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io) to learn more about our liquidity mining campaigns.
+> 🏛 **Token issuers**: if your token is listed on KuCoin or on [any of the exchanges](../../../exchanges/index.md) that Hummingbot is integrated with, please contact the team at [operations@hummingbot.org](mailto:operations@hummingbot.org) to learn more about our liquidity mining campaigns.
 

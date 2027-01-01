@@ -20,7 +20,7 @@ During the past nine months since we launched liquidity mining, we witnessed gre
 
 MrBig1964 is one of our Eagle Club members, who has been trading cryptocurrency and Forex for years. In his interview, he emphasizes the compounding effect of daily small profits (0.6-0.7% in his case) and suggests fellow traders do stay calm and do not be greedy. 
 
-**Disclaimer: Not financial advice. All views expressed in this interview are the interviewee’s and do not represent the opinions of hummingbot.io. Hummingbot does not guarantee nor claim to guarantee profits.**
+**Disclaimer: Not financial advice. All views expressed in this interview are the interviewee’s and do not represent the opinions of Hummingbot. Hummingbot does not guarantee nor claim to guarantee profits.**
 
 <!-- more -->
 
@@ -81,11 +81,4 @@ Take some time using the paper trading mode before throwing your money in the ma
 Configure your bot using larger spreads and reduce them slowly until you get a balance in your filled transactions that don’t make you run into loss. If you are able to configure your bot to give you a small profit or, at least, not lose money after taking fees in account, then the liquidity mining will give you the profit. With some 0.6% to 0.7% profit per day, with **compounding**, you will get good money.
 Don’t be greedy... 
 
-### Learn More
-
-- [Hummingbot Miner app](https://miners.hummingbot.io)
-- [Active campaigns](https://miner.hummingbot.io/markets)
-- [Hummingbot Help Center](https://support.hummingbot.io/)
-
-
-For exchanges and projects who would like to learn more about liquidity mining, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and projects who would like to learn more about liquidity mining, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).

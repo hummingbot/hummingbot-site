@@ -64,6 +64,6 @@ One small note: our team is currently working on improving the Gateway code (nee
 
 Our team is excited about this hackathon, and we are expecting some great contributions from our community!
 
-If you haven’t already, join our [Discord](https://discord.hummingbot.io/) to start discussing the bounties on the #dev channels, where our development team will be around to help with any questions for bounty hunters.
+If you haven’t already, join our [Discord](https://discord.gg/hummingbot) to start discussing the bounties on the #dev channels, where our development team will be around to help with any questions for bounty hunters.
 
 Good luck, and good hunt!

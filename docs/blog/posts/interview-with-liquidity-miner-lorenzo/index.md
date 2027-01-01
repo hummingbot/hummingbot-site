@@ -18,7 +18,7 @@ In this post, we introduce Lorenzo Boyice, a relatively new member of our commun
 
 <!-- more -->
 
-**Disclaimer: The views expressed in this interview are solely those of the interviewee and do not represent the opinions of hummingbot.io. Hummingbot does not guarantee nor claim to guarantee profits.**
+**Disclaimer: The views expressed in this interview are solely those of the interviewee and do not represent the opinions of Hummingbot. Hummingbot does not guarantee nor claim to guarantee profits.**
 
 ### Could you share a bit about your background?
 
@@ -84,10 +84,7 @@ Trust your instincts and make decisive choices. It's important to commit to a de
 
 ### Learn More
 
-- [Hummingbot Miner’s app](https://miners.hummingbot.io): current liquidity mining campaigns
-- [Hummingbot Help Center](https://support.hummingbot.io/)
 - [Liquidity mining free trainings](https://www.eventbrite.com/e/learn-to-use-hummingbot-crypto-market-making-live-training-session-tickets-100968806418)
 - [Liquidity mining whitepaper](../../../liquidity-mining.pdf)
-- [Getting started](https://support.hummingbot.io/miner/getting-started)
 
-For exchanges and projects interested in liquidity mining, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and projects interested in liquidity mining, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).

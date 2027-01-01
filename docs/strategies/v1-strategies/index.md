@@ -21,7 +21,6 @@ These strategies are included in each monthly release. They are not maintained b
 | [avellaneda_market_making](avellaneda-market-making.md)        | Single-pair market making strategy based on the classic Avellaneda-Stoikov paper  |
 | [cross_exchange_mining](cross-exchange-mining.md)              | Community-maintained mod of Cross Exchange Market Making strategy |
 | [hedge](hedge.md)                                              | Hedges spot exchange inventory risk using perpetual swaps |
-| [liquidity_mining](liquidity-mining.md)                        | Provide liquidity on multiple pairs using a single base or quote token |
 | [perpetual_market_making](perpetual-market-making.md)          | Community| Market-making strategy for perpetual swap markets |
 | [spot_perpetual_arbitrage](spot-perpetual-arbitrage.md)        | Exploits price differences between spot and perpetual swap exchanges |
 
